@@ -17,3 +17,6 @@
 
 - https://www.scala-js.org/
 - https://github.com/jtransc/jtransc (java/kotlin/scala -> javascript, haxe, etc)
+
+## Misc
+ - [Loads of Kotlin libs to learn from](https://github.com/soywiz)
