@@ -9,7 +9,8 @@
 - kotlin stdlib 1MB on js
 - multi-target build isn't that easy yet:
     - [Limitations detailed](https://discuss.kotlinlang.org/t/multitargeting-requires-actual-stdlib-not-just-wrappers/2261/3)
-    - [Example multi-backend build (jvm & javascript)](https://github.com/Kotlin/kotlinx.html) 
+    - [Example multi-backend build (jvm & javascript)](https://github.com/Kotlin/kotlinx.html)  
+    - [feedback-questions-about-multitarget-jvm-js-native-projects-libraries/2595](https://discuss.kotlinlang.org/t/feedback-questions-about-multitarget-jvm-js-native-projects-libraries/2595)
 - Multi-target Math trick [by using typealias](https://youtrack.jetbrains.com/issue/KT-16175)
 
 ## Alternatives
