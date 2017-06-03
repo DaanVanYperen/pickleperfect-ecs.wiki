@@ -7,9 +7,10 @@
 ### Gotcha's 
 
 - kotlin stdlib 1MB on js
-- multi-backend build isn't that easy yet:
+- multi-target build isn't that easy yet:
     - [Limitations detailed](https://discuss.kotlinlang.org/t/multitargeting-requires-actual-stdlib-not-just-wrappers/2261/3)
     - [Example multi-backend build (jvm & javascript)](https://github.com/Kotlin/kotlinx.html) 
+- Multi-target Math trick [by using typealias](https://youtrack.jetbrains.com/issue/KT-16175)
 
 ## Alternatives
 
