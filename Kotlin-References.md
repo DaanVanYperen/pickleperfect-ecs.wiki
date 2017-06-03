@@ -1,0 +1,16 @@
+## Research misc
+
+### Efficiency
+
+[for loops vs foreach](https://blog.gouline.net/kotlin-bits-for-loops-vs-foreach-30548d7472a5)
+
+### Gotcha's 
+
+- kotlin stdlib 1MB on js
+- multi-backend build isn't that easy yet:
+    [Limitations detailed](https://discuss.kotlinlang.org/t/multitargeting-requires-actual-stdlib-not-just-wrappers/2261/3)
+    [Example multi-backend build (jvm & javascript)](https://github.com/Kotlin/kotlinx.html) 
+
+## Alternatives
+
+- https://www.scala-js.org/
