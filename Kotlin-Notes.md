@@ -13,8 +13,11 @@
     - [feedback-questions-about-multitarget-jvm-js-native-projects-libraries/2595](https://discuss.kotlinlang.org/t/feedback-questions-about-multitarget-jvm-js-native-projects-libraries/2595)
 - Multi-target Math trick [by using typealias](https://youtrack.jetbrains.com/issue/KT-16175)
  - no reflection and/or metaprogramming support in roadmap for 1.2, as well as DI and serialization. [kotlin docs on js-reflection](https://kotlinlang.org/docs/reference/js-reflection.html)
-## Alternatives 
 
+## Questions
+- How can we handle resetting components in kotlin? Code generation?
+
+## Alternatives 
 - https://www.scala-js.org/
 - https://github.com/jtransc/jtransc (java/kotlin/scala -> javascript, haxe, etc)
 
