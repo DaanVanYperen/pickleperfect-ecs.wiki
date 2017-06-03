@@ -12,7 +12,7 @@
     - [Example multi-backend build (jvm & javascript)](https://github.com/Kotlin/kotlinx.html)  
     - [feedback-questions-about-multitarget-jvm-js-native-projects-libraries/2595](https://discuss.kotlinlang.org/t/feedback-questions-about-multitarget-jvm-js-native-projects-libraries/2595)
 - Multi-target Math trick [by using typealias](https://youtrack.jetbrains.com/issue/KT-16175)
- - no reflection and/or metaprogramming support in roadmap for 1.2, as well as DI and serialization.[kotlin docs on js-reflection](https://kotlinlang.org/docs/reference/js-reflection.html)
+ - no reflection and/or metaprogramming support in roadmap for 1.2, as well as DI and serialization. [kotlin docs on js-reflection](https://kotlinlang.org/docs/reference/js-reflection.html)
 ## Alternatives 
 
 - https://www.scala-js.org/
