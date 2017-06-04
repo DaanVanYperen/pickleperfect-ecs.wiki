@@ -21,6 +21,9 @@
 - https://www.scala-js.org/
 - https://github.com/jtransc/jtransc (java/kotlin/scala -> javascript, haxe, etc)
 
+## Performance
+ - [Loops vs foreach bytecode difference](https://blog.gouline.net/kotlin-bits-for-loops-vs-foreach-30548d7472a5)
+
 ## Misc
  - [Loads of Kotlin libs to learn from](https://github.com/soywiz)
  - [Panda ECS](https://github.com/pandaframework/panda-ecs)
