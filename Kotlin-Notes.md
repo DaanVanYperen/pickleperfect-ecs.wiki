@@ -27,3 +27,4 @@
 ## Misc
  - [Loads of Kotlin libs to learn from](https://github.com/soywiz)
  - [Panda ECS](https://github.com/pandaframework/panda-ecs)
+ - [Kotlin style guide](https://github.com/yole/kotlin-style-guide/issues)
