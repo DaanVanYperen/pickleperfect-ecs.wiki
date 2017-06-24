@@ -19,7 +19,10 @@
 
 ## Performance
  - [Loops vs foreach bytecode difference](https://blog.gouline.net/kotlin-bits-for-loops-vs-foreach-30548d7472a5)
- - [Hidden costs](https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-2-324a4a50b70) 
+ - [Hidden costs PART 1](https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-1-fbb9935d9b62)
+ - [Hidden costs PART 2](https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-2-324a4a50b70) 
+ - [Hidden costs PART 3](https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-3-3bf6e0dbf0a4)
+
 
 ## Misc
  - [Loads of Kotlin libs to learn from](https://github.com/soywiz)
